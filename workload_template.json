@@ -1,0 +1,1426 @@
+{
+  "pause_ms": 100,
+  "chain_id": 1337,
+  "epsilons": [
+    0.05,
+    0.1,
+    0.4,
+    0.5,
+    0.7,
+    1.0,
+    2.0
+  ],
+  "jobs": [
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 10,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 10,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 10,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 10,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 10,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 10,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 10,
+      "trial": 1,
+      "epsilons": [
+        0.5
+      ],
+      "all_remaining": false
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 10,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 10,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 10,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 10,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 10,
+      "trial": 1,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 10,
+      "trial": 2,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 10,
+      "trial": 3,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 10,
+      "trial": 4,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 10,
+      "trial": 5,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 100,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 100,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 100,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 100,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 100,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 100,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 100,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 100,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 100,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 100,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 100,
+      "trial": 1,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 100,
+      "trial": 2,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 100,
+      "trial": 3,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 100,
+      "trial": 4,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 100,
+      "trial": 5,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 250,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 250,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 250,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 250,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "personal",
+      "records": 250,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 250,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 250,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 250,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 250,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "personal",
+      "records": 250,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 250,
+      "trial": 1,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 250,
+      "trial": 2,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 250,
+      "trial": 3,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 250,
+      "trial": 4,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "personal",
+      "records": 250,
+      "trial": 5,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 10,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 10,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 10,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 10,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 10,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 10,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 10,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 10,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 10,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 10,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 10,
+      "trial": 1,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 10,
+      "trial": 2,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 10,
+      "trial": 3,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 10,
+      "trial": 4,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 10,
+      "trial": 5,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 100,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 100,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 100,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 100,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 100,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 100,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 100,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 100,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 100,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 100,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 100,
+      "trial": 1,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 100,
+      "trial": 2,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 100,
+      "trial": 3,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 100,
+      "trial": 4,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 100,
+      "trial": 5,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 250,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 250,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 250,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 250,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "treatment",
+      "records": 250,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 250,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 250,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 250,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 250,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "treatment",
+      "records": 250,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 250,
+      "trial": 1,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 250,
+      "trial": 2,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 250,
+      "trial": 3,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 250,
+      "trial": 4,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "treatment",
+      "records": 250,
+      "trial": 5,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 10,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 10,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 10,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 10,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 10,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 10,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 10,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 10,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 10,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 10,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 10,
+      "trial": 1,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 10,
+      "trial": 2,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 10,
+      "trial": 3,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 10,
+      "trial": 4,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 10,
+      "trial": 5,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 100,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 100,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 100,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 100,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 100,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 100,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 100,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 100,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 100,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 100,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 100,
+      "trial": 1,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 100,
+      "trial": 2,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 100,
+      "trial": 3,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 100,
+      "trial": 4,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 100,
+      "trial": 5,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 250,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 250,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 250,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 250,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S1",
+      "category": "history",
+      "records": 250,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 250,
+      "trial": 1,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 250,
+      "trial": 2,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 250,
+      "trial": 3,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 250,
+      "trial": 4,
+      "epsilons": []
+    },
+    {
+      "stage": "S2",
+      "category": "history",
+      "records": 250,
+      "trial": 5,
+      "epsilons": []
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 250,
+      "trial": 1,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 250,
+      "trial": 2,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 250,
+      "trial": 3,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 250,
+      "trial": 4,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    },
+    {
+      "stage": "S3",
+      "category": "history",
+      "records": 250,
+      "trial": 5,
+      "epsilons": [
+        0.05,
+        0.1,
+        0.4,
+        0.5,
+        0.7,
+        1.0,
+        2.0
+      ],
+      "all_remaining": true
+    }
+  ],
+  "expected_cases": {
+    "S1": 45,
+    "S2": 45,
+    "S3": 315
+  },
+  "datasets": [
+    {
+      "category": "history",
+      "records": 10,
+      "filename": "cleaned_pastHistory_batch_10_0.csv"
+    },
+    {
+      "category": "history",
+      "records": 100,
+      "filename": "cleaned_pastHistory_batch_100_1.csv"
+    },
+    {
+      "category": "history",
+      "records": 250,
+      "filename": "cleaned_pastHistory_batch_250_2.csv"
+    },
+    {
+      "category": "personal",
+      "records": 10,
+      "filename": "cleaned_patient10.csv"
+    },
+    {
+      "category": "personal",
+      "records": 100,
+      "filename": "cleaned_patient100.csv"
+    },
+    {
+      "category": "personal",
+      "records": 250,
+      "filename": "cleaned_patient250.csv"
+    },
+    {
+      "category": "treatment",
+      "records": 10,
+      "filename": "treatment-10.csv"
+    },
+    {
+      "category": "treatment",
+      "records": 100,
+      "filename": "treatment-100.csv"
+    },
+    {
+      "category": "treatment",
+      "records": 250,
+      "filename": "treatment-250.csv"
+    }
+  ]
+}
