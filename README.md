@@ -1,4 +1,4 @@
-# Blockchain-based encrypted EMR benchmark (Paper 1)
+# Blockchain-based encrypted EMR benchmark
 
 Source-code release candidate for **Performance Evaluation of Blockchain-Based Encrypted Electronic Medical Records with Live Laplace-Perturbed Aggregate Queries** by Jwalant Babubhai Baria and Dr. Safvan Vahora. Correspondence: jwalant.baria@gmail.com.
 
